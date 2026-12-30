@@ -1,0 +1,10 @@
+Output: Bill of Materials
+Type  : BOM
+From  : Variant [[No Variations]] of Project [Motion Detector Light.PrjPcb]
+   Generated File[Bill of Materials-Motion Detector Light.xlsx]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 7:17:44 AM On 30-Dec-26

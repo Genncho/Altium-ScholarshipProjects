@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\Altium-ScholarshipProjects\Motion Detector Light\Motion Detector Light.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=motion detector light-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=motion detector light-slotholes.txt|DrillLayers=gtl,g1,g2,gbl

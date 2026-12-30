@@ -1,0 +1,37 @@
+Altium Designer Pick and Place Locations
+D:\Altium-ScholarshipProjects\Motion Detector Light\Project Outputs for Free Documents\Pick Place\Pick Place for Motion Detector Light.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       30-12-26
+Time:       07:17
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment          Layer    Footprint              Center-X(mil) Center-Y(mil) Rotation Description                                                                                              
+U2         CD4017BNSR       TopLayer NS0016A_L              1397.638      925.197       90       "CMOS Decade Counter with 10 Decoded Outputs, NS0016A, LARGE T&R"                                        
+U1         Opamp            TopLayer SOIC-SN8_L             984.252       1732.284      180      "OpAmp
+Schematic may be bad, replace if need be"                                                        
+RT1        "Trimpot 10K"    TopLayer FP-3296W-MFG           1436.811      1712.598      180      "TRIMMER 10K OHM 0.5W PC PIN TOP"                                                                        
+R6         220R             TopLayer FP-RMCF1206-MFG        1358.268      669.291       180      "220O ±5% 0.25W 1206 Thick Film Chip Resistor AEC-Q200 compliant"                                        
+R5         220R             TopLayer FP-RMCF1206-MFG        2066.929      708.661       270      "220O ±5% 0.25W 1206 Thick Film Chip Resistor AEC-Q200 compliant"                                        
+R4         220R             TopLayer FP-RMCF1206-MFG        1673.228      1299.213      270      "220O ±5% 0.25W 1206 Thick Film Chip Resistor AEC-Q200 compliant"                                        
+R3         220              TopLayer FP-RMCF1206-MFG        1220.472      1787.402      180      "220O ±5% 0.25W 1206 Thick Film Chip Resistor AEC-Q200 compliant"                                        
+R2         10KR             TopLayer FP-RK73H2A-IPC_B       2893.701      1476.378      180      "10kO ±0.5% 0.25W Chip Resistor 0805 Flat Chip (Anti-Sulfuration) AEC-Q200 Qualified"                    
+Q1         2N7002H6327XTSA2 TopLayer FP-PG-SOT23-3-IPC_B    1732.284      688.976       180      "MOSFET N-CH 60V 0.3A SOT23"                                                                             
+PT1        NPN              TopLayer FP-6_544-5185_03-4-MFG 433.071       1594.488      0        "SENSOR PHOTO 570NM TOP VIEW RAD"                                                                        
+P1         TSW-103-07-L-S   TopLayer SMTC-TSW-103-07-X-S    59.055        1753.543      90       "0.025" SQ Post Header, Through-hole, Vertical, -55 to 125 degC, 2.54 mm Pitch, 3-Pin, Male, RoHS"       
+LED2       Green            TopLayer FP-LTL2P3KGKNN-MFG     1988.189      1062.992      180      "LED GREEN CLEAR T-1 3/4 T/H"                                                                            
+LED1       RED              TopLayer AVAG-HLMP-3301-2       1347.638      1259.842      180      "T-1 3/4 (5 mm) Diffused LED Lamp, 1.9 V, -40 to 100 degC, 2-Pin THD, RoHS, Bulk"                        
+K1         JW1FSN-B-DC5V    TopLayer FP-JW1FSN-B-DC5V-MFG   1431.102      314.961       180      "RELAY GEN PURPOSE SPDT 10A 5V"                                                                          
+J2         691201820002     TopLayer 691201820002           413.386       305.118       0        "Terminal Block, 10 Mm, 45DEG, Rising Cage Clamp, 12-30 AWG, 2 Pins"                                     
+J1         Pwr_IN           TopLayer CUI-PJ-002A_V          2736.220      1844.488      0        "Through Hole Right Angle DC Power Jack, 2.5 A, 2 mm Center Pin, 3 Position, -25 to 85 degC, RoHS, Bulk" 
+DS1        IR_LED           TopLayer VISH-TSAL6200          2677.165      1299.213      0        "High Power Infrared Emitting Diode, GaAlAs, MQW, 1.35 V, 100 mA, -40 to 85 degC, 2-Pin THD, RoHS, Bulk" 
+D1         1N4007FL         TopLayer FP-1N4007FL-MFG        1929.134      708.661       270      "1N4007FL Diode Gen Purp 1KV 1A SOD123FL"                                                                
+C5         0.1uF            TopLayer FP-GRM21B-0_1-IPC_A    1673.228      1850.394      90       "Chip Multilayer Ceramic Capacitors for General Purpose, 0805, 0.10uF, U2J, -750ppm/°C, 5%, 10V"         
+C4         100uF            TopLayer WCAP-ASLI_D5H5.5       984.252       1279.528      180      "Alum. Electrolytic Cap 100UF 25V 5MMV-CHIP Wcap-asli, Lifetime 2000H +105OC"                            
+C3         0.1uF            TopLayer FP-GRM21B-0_1-IPC_A    1811.024      1850.394      90       "Chip Multilayer Ceramic Capacitors for General Purpose, 0805, 0.10uF, U2J, -750ppm/°C, 5%, 10V"         
+C2         470uF            TopLayer WCAP-AS5H_D10H10.5     2283.465      1692.913      270      "CAPACITOR, 470UF, 10VDC, ALUM ELECT, SMD; Available until stocks are exhausted"                         
+C1         1uF              TopLayer FP-T491A105K016AT-MFG  1948.819      1850.394      270      "CAP TANT 1UF 10% 16V 1206"                                                                              
