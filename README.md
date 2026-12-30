@@ -11,7 +11,7 @@ A 5 V circuit that switches a lamp using infrared motion sensing:
 3. A CD4017 decade counter changes state on each trigger, so one trigger turns the lamp on and the next turns it off.
 4. A MOSFET drives the relay that switches the lamp.
 
-The schematics are based on this sketch:
+The schematics are based on this sketch (not mine, provided by course material):
 
 ![Hand-drawn schematic of the motion detector light](Drawing.PNG)
 
