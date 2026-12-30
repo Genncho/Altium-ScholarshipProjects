@@ -19,7 +19,7 @@ The schematics are based on this sketch (not mine, provided by course material):
 
 - [x] Schematic symbols and footprints
 - [x] Schematic capture
-- [ ] PCB layout
+- [x] PCB layout
 
 ## Repository contents
 
